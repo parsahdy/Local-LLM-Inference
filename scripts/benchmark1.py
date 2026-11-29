@@ -1,3 +1,5 @@
+# Sending the same prompt five times - Prompt Cache On
+
 import csv
 import json
 import time
@@ -34,7 +36,7 @@ PAYLOAD = {
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-RESULTS_DIR = PROJECT_ROOT / "benchmark" / "results"
+RESULTS_DIR = PROJECT_ROOT / "benchmarks" / "results"
 
 
 # -----------------------------------
