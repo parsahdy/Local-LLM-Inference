@@ -1,0 +1,70 @@
+﻿model,model_size_mb,prompt_name,repetition,ttft_seconds,generation_time,total_time_seconds,prompt_n,cache_n,cache_hit_ratio,prompt_ms,prompt_tps,completion_tokens,generation_tps,ram_usage_mb,response,load_time_seconds
+Q4,1065.56,knowledge,1,4.8245,13.287,18.1115,50,0,0.0,4298.564,11.63,128,9.44,617.28,"RAM (Random Access Memory) and storage are both components of a computer, but they serve different purposes and have different characteristics.
+
+RAM is a temporary storage area that is used to store data that the computer is currently using. It is like a short-term memory that holds information that the computer is actively working on. RAM is volatile, meaning that it loses its data when the computer is turned off. It is fast and can hold a large amount of data, but it is limited in size compared to storage.
+
+Storage, on the other hand, is a permanent storage area that is used to store data that the computer is not currently using. It",0.26
+Q4,1065.56,knowledge,2,1.3269,12.908,14.2349,50,0,0.0,1286.923,38.85,128,9.84,617.28,"RAM (Random Access Memory) and storage are both components of a computer, but they serve different purposes and have different characteristics.
+
+RAM is a temporary storage area that is used to store data that the computer is currently using. It is like a short-term memory that holds information that the computer is actively working on. RAM is volatile, meaning that it loses its data when the computer is turned off. It is fast and can hold a large amount of data, but it is limited in size compared to storage.
+
+Storage, on the other hand, is a permanent storage area that is used to store data that the computer is not currently using. It",0.26
+Q4,1065.56,knowledge,3,1.9027,19.2395,21.1423,50,0,0.0,1898.789,26.33,128,6.6,617.28,"RAM (Random Access Memory) and storage are both components of a computer, but they serve different purposes and have different characteristics.
+
+RAM is a temporary storage area that is used to store data that the computer is currently using. It is like a short-term memory that holds information that the computer is actively working on. RAM is volatile, meaning that it loses its data when the computer is turned off. It is fast and can hold a large amount of data, but it is limited in size compared to storage.
+
+Storage, on the other hand, is a permanent storage area that is used to store data that the computer is not currently using. It",0.26
+Q4,1065.56,summarization,1,3.595,7.9212,11.5162,107,0,0.0,3503.272,30.54,65,8.1,617.32,"Machine learning is a branch of artificial intelligence that allows systems to identify patterns from data. Deep learning, a subset of machine learning, employs neural networks with multiple layers to learn intricate representations. Large language models are trained on extensive text datasets and can execute tasks such as summarization, translation, question answering, and code generation.",0.26
+Q4,1065.56,summarization,2,3.0385,6.6647,9.7032,107,0,0.0,3033.011,35.28,65,9.6,617.32,"Machine learning is a branch of artificial intelligence that allows systems to identify patterns from data. Deep learning, a subset of machine learning, employs neural networks with multiple layers to learn intricate representations. Large language models are trained on extensive text datasets and can execute tasks such as summarization, translation, question answering, and code generation.",0.26
+Q4,1065.56,summarization,3,2.8462,5.4455,8.2917,107,0,0.0,2841.859,37.65,65,11.75,617.32,"Machine learning is a branch of artificial intelligence that allows systems to identify patterns from data. Deep learning, a subset of machine learning, employs neural networks with multiple layers to learn intricate representations. Large language models are trained on extensive text datasets and can execute tasks such as summarization, translation, question answering, and code generation.",0.26
+Q4,1065.56,extraction,1,3.1985,4.5189,7.7175,78,0,0.0,1950.281,39.99,50,10.87,617.32,"```json
+{
+  ""Company"": ""Example Technology"",
+  ""CEO"": ""John Smith"",
+  ""Founded"": ""2018"",
+  ""Employees"": 250,
+  ""Headquarters"": ""Berlin""
+}
+```",0.26
+Q4,1065.56,extraction,2,1.7297,3.9953,5.7249,78,0,0.0,1726.24,45.18,50,12.43,617.32,"```json
+{
+  ""Company"": ""Example Technology"",
+  ""CEO"": ""John Smith"",
+  ""Founded"": ""2018"",
+  ""Employees"": 250,
+  ""Headquarters"": ""Berlin""
+}
+```",0.26
+Q4,1065.56,extraction,3,1.7504,3.9121,5.6625,78,0,0.0,1747.184,44.64,50,12.53,617.32,"```json
+{
+  ""Company"": ""Example Technology"",
+  ""CEO"": ""John Smith"",
+  ""Founded"": ""2018"",
+  ""Employees"": 250,
+  ""Headquarters"": ""Berlin""
+}
+```",0.26
+Q4,1065.56,reasoning,1,2.9751,12.2455,15.2205,79,0,0.0,2033.171,38.86,128,10.38,617.32,"To determine how many employees work in each department, we need to calculate the number of employees in the engineering department, the sales department, and the other departments.
+
+1. **Calculate the number of employees in the engineering department:**
+   - 25% of the 120 employees work in engineering.
+   - Number of employees in engineering = \( 25\% \times 120 = 0.25 \times 120 = 30 \).
+
+2. **Calculate the number of employees in the sales department:**
+   - 40% of the 120 employees",0.26
+Q4,1065.56,reasoning,2,1.9475,10.4577,12.4052,79,0,0.0,1925.27,41.03,128,12.14,617.32,"To determine how many employees work in each department, we need to calculate the number of employees in the engineering department, the sales department, and the other departments.
+
+1. **Calculate the number of employees in the engineering department:**
+   - 25% of the 120 employees work in engineering.
+   - Number of employees in engineering = \( 25\% \times 120 = 0.25 \times 120 = 30 \).
+
+2. **Calculate the number of employees in the sales department:**
+   - 40% of the 120 employees",0.26
+Q4,1065.56,reasoning,3,1.846,10.1701,12.0161,79,0,0.0,1841.404,42.9,128,12.49,617.32,"To determine how many employees work in each department, we need to calculate the number of employees in the engineering department, the sales department, and the other departments.
+
+1. **Calculate the number of employees in the engineering department:**
+   - 25% of the 120 employees work in engineering.
+   - Number of employees in engineering = \( 25\% \times 120 = 0.25 \times 120 = 30 \).
+
+2. **Calculate the number of employees in the sales department:**
+   - 40% of the 120 employees",0.26
